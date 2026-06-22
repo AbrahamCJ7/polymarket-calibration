@@ -1,7 +1,23 @@
+# Data files (reproducible via fetch_data.py)
 data/*.json
 data/*.csv
 data/*.parquet
+
+# Python
 __pycache__/
 *.pyc
+*.pyo
 .ipynb_checkpoints/
+
+# Environment
 .env
+.venv/
+venv/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
